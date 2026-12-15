@@ -1,0 +1,21 @@
+{
+  "name": "VF3 YouTube Hub",
+  "short_name": "VF3 Hub",
+  "description": "Trình phát YouTube tối ưu cho màn hình ô tô VinFast VF3 (hỗ trợ toàn màn hình và chia đôi màn hình).",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#0b0c10",
+  "theme_color": "#0b0c10",
+  "lang": "vi",
+  "categories": ["entertainment", "utilities"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%230b0c10'/%3E%3Crect x='24' y='24' width='464' height='464' rx='96' fill='none' stroke='%2300d2ff' stroke-width='20'/%3E%3Cpath d='M196 156v200l164-100z' fill='%2300d2ff'/%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

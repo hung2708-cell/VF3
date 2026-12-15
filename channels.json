@@ -1,0 +1,44 @@
+[
+  {
+    "id": "lofi-chill",
+    "title": "Lofi Chill 24/7",
+    "icon": "🎧",
+    "type": "video",
+    "value": "jfKfPfyJRdk"
+  },
+  {
+    "id": "remix-lai-xe",
+    "title": "Remix Lái Xe",
+    "icon": "🔊",
+    "type": "search",
+    "value": "nhạc remix lái xe hay nhất"
+  },
+  {
+    "id": "vtv24-live",
+    "title": "VTV24 Trực Tiếp",
+    "icon": "📺",
+    "type": "live",
+    "value": "UCabsTV34JwALXKGMqHpvUiA"
+  },
+  {
+    "id": "top-hit-vpop",
+    "title": "Top Hit V-Pop",
+    "icon": "🎵",
+    "type": "search",
+    "value": "top hit vpop mới nhất"
+  },
+  {
+    "id": "podcast-kd",
+    "title": "Podcast K.Doanh",
+    "icon": "🎙️",
+    "type": "search",
+    "value": "podcast kinh doanh tiếng việt"
+  },
+  {
+    "id": "tin-thoi-su",
+    "title": "Tin Tức Thời Sự",
+    "icon": "📰",
+    "type": "search",
+    "value": "tin tức thời sự mới nhất hôm nay"
+  }
+]
